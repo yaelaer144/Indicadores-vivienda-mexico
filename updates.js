@@ -1,7 +1,7 @@
 window.DashboardUpdates={
-  "generated_at": "2026-12-01T01:45:24.222237+00:00",
-  "latest_data_period": "2026-11-27",
-  "last_verification": "2026-12-01T01:45:23.984017+00:00",
+  "generated_at": "2026-12-11T07:41:27.601209+00:00",
+  "latest_data_period": "2026-12-04",
+  "last_verification": "2026-12-11T07:41:27.528914+00:00",
   "sources": [
     {
       "label": "IGAE e IMAI construcción",
@@ -14,8 +14,8 @@ window.DashboardUpdates={
     {
       "label": "IFB construcción residencial",
       "provider": "INEGI",
-      "published_latest_period": "2026-08",
-      "last_verification": "2026-12-01T01:45:23.984017+00:00",
+      "published_latest_period": "2026-09",
+      "last_verification": "2026-12-11T07:41:27.528914+00:00",
       "status": "actualizado / verificado",
       "status_file": "ifb_residencial_update_status.json"
     },
@@ -70,8 +70,8 @@ window.DashboardUpdates={
     {
       "label": "Avance del Programa de Vivienda para el Bienestar",
       "provider": "Sedatu / Presidencia",
-      "published_latest_period": "2026-11-27",
-      "last_verification": "2026-11-27T22:47:42.887044+00:00",
+      "published_latest_period": "2026-12-04",
+      "last_verification": "2026-12-04T22:03:39.294236+00:00",
       "status": "actualizado / verificado",
       "status_file": "pvb_update_status.json"
     },
@@ -87,7 +87,7 @@ window.DashboardUpdates={
       "label": "Índices laborales ENEC",
       "provider": "INEGI",
       "published_latest_period": "2026-09",
-      "last_verification": "2026-11-29T22:15:22.753387+00:00",
+      "last_verification": "2026-12-10T05:55:11.419714+00:00",
       "status": "actualizado / verificado",
       "status_file": "enec_indices_update_status.json"
     },
