@@ -1,7 +1,7 @@
 {
   "conavi": {
     "estado": "actualizado",
-    "periodo": "2026-12-03",
+    "periodo": "2026-12-11",
     "valores": {
       "pvb_conavi_housing": 73490,
       "pvb_conavi_hectares": 560,
@@ -10,21 +10,10 @@
     "fuente": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-15-de-junio-de-2026"
   },
   "status": "actualizado",
-  "checked_at_utc": "2026-12-04T22:03:39.294236+00:00",
+  "checked_at_utc": "2026-12-12T07:08:09.884199+00:00",
   "articulos_validados": 1,
   "articulos_conavi_validados": 2,
-  "nuevas_filas": [
-    {
-      "periodo": "2026-12-04",
-      "etapa": "Contratadas",
-      "viviendas": 667000
-    },
-    {
-      "periodo": "2026-12-04",
-      "etapa": "En construcción",
-      "viviendas": 277000
-    }
-  ],
+  "nuevas_filas": [],
   "errores_consulta": [],
   "ultimo_periodo": "2026-12-04",
   "nota": "Solo cifras nacionales de contratadas y en obra verificadas juntas. No se equiparan asignadas, colocadas y entregadas."

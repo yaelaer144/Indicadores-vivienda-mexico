@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:03:39",
+  "generated_at": "2026-12-12T07:08:09",
   "objetivo": "Preferencia 2016; alternativa 2018 cuando la serie validada no tenga histórico anterior o cambie metodología",
   "series": [
     {
@@ -25,8 +25,8 @@
       "frecuencia": "mensual",
       "objetivo_inicio": "2016-01",
       "primer_periodo": "2016-01",
-      "ultimo_periodo": "2026-08",
-      "observaciones": 128,
+      "ultimo_periodo": "2026-09",
+      "observaciones": 129,
       "cobertura_objetivo": "completo"
     },
     {
