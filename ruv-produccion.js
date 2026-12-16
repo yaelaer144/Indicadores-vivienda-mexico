@@ -1,8 +1,8 @@
 window.RUV_PRODUCTION = {
   "source": "SEDATU / SNIIV / RUV",
   "endpoint": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetProduccion",
-  "generated_at": "2026-11-16T23:30:21.936912+00:00",
-  "latest_period": "2026-08",
+  "generated_at": "2026-12-16T22:20:29.680583+00:00",
+  "latest_period": "2026-09",
   "fallback": false,
   "fallback_note": "Respaldo actualizado automáticamente con API SNIIV; años históricos previos conservados.",
   "total": {
@@ -93,9 +93,9 @@ window.RUV_PRODUCTION = {
       },
       {
         "year": 2026,
-        "months_observed": 8,
+        "months_observed": 9,
         "partial": true,
-        "total": 91278
+        "total": 103859
       }
     ]
   },
@@ -307,16 +307,16 @@ window.RUV_PRODUCTION = {
       },
       {
         "year": 2026,
-        "months_observed": 8,
+        "months_observed": 9,
         "partial": true,
-        "total": 91278,
+        "total": 103859,
         "values": {
-          "Económica": 306,
-          "Popular B1": 214,
-          "Popular B2": 991,
-          "Popular B3": 7890,
-          "Tradicional": 49953,
-          "Media-residencial": 31924
+          "Económica": 372,
+          "Popular B1": 706,
+          "Popular B2": 1142,
+          "Popular B3": 8620,
+          "Tradicional": 56385,
+          "Media-residencial": 36634
         }
       }
     ]

@@ -1,35 +1,35 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-16T23:30:24",
+  "updated_at": "2026-12-16T22:20:32",
   "rows": [
     {
       "indicador": "ruv_inventory",
-      "valor": 411250,
-      "periodo": "2026-08-31",
+      "valor": 419165,
+      "periodo": "2026-09-30",
       "fuente": "SEDATU / SNIIV · Inventario de vivienda"
     },
     {
       "indicador": "financing_total",
-      "valor": 616837,
-      "periodo": "2026-08-31",
+      "valor": 706646,
+      "periodo": "2026-09-30",
       "fuente": "SEDATU / SNIIV · Financiamientos"
     },
     {
       "indicador": "pvb_conavi_housing",
       "valor": "73490",
-      "periodo": "2026-11-12",
+      "periodo": "2026-12-11",
       "fuente": "CONAVI / Presidencia · https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-15-de-junio-de-2026"
     },
     {
       "indicador": "pvb_conavi_hectares",
       "valor": "560",
-      "periodo": "2026-11-12",
+      "periodo": "2026-12-11",
       "fuente": "CONAVI / Presidencia · https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-15-de-junio-de-2026"
     },
     {
       "indicador": "pvb_conavi_predios",
       "valor": "138",
-      "periodo": "2026-11-12",
+      "periodo": "2026-12-11",
       "fuente": "CONAVI / Presidencia · https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-15-de-junio-de-2026"
     }
   ]

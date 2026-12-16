@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-16T23:30:21.937293+00:00",
-  "latest_period": "2026-08",
+  "updated_at": "2026-12-16T22:20:29.681410+00:00",
+  "latest_period": "2026-09",
   "source_url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetProduccion/2016,2026/00/000/anio,mes,segmento",
   "years_received": [
     2016,
@@ -16,5 +16,5 @@
     2025,
     2026
   ],
-  "rows_received": 978
+  "rows_received": 986
 }
