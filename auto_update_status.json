@@ -17,7 +17,7 @@
   },
   "enec_labor": {
     "status": "actualizado",
-    "ultimo": "2026-08",
+    "ultimo": "2026-09",
     "ids": {
       "personal_construccion": "720286",
       "personal_edificacion": "722171",
@@ -28,9 +28,9 @@
       "remuneraciones_construccion": "720318",
       "remuneraciones_edificacion": "722235"
     },
-    "observaciones": 128
+    "observaciones": 129
   },
-  "updated_at_utc": "2026-11-15T19:23:47.719520+00:00",
+  "updated_at_utc": "2026-12-16T06:35:07.131824+00:00",
   "inicio_historico": "2016",
   "updated_by": "GitHub Actions / INEGI API"
 }
