@@ -1,6 +1,6 @@
 {
   "fuente": "INEGI ENEC 2018, índices originales",
-  "fecha_utc": "2026-12-18T19:59:57.054435+00:00",
+  "fecha_utc": "2026-12-19T19:15:40.501068+00:00",
   "series": {
     "personal_construccion": {
       "id": "720286",
@@ -78,35 +78,35 @@
   "estado": "actualizado",
   "comparacion_historica": {
     "personal_construccion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "personal_edificacion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "personal_obreros": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "personal_administrativos": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "horas_construccion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "horas_edificacion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "remuneraciones_construccion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     },
     "remuneraciones_edificacion": {
-      "comparaciones": 129,
+      "comparaciones": 130,
       "error_relativo_mediano": 0.0
     }
   },
