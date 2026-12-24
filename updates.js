@@ -1,7 +1,7 @@
 window.DashboardUpdates={
-  "generated_at": "2026-12-17T19:49:15.900153+00:00",
+  "generated_at": "2026-12-24T20:43:46.995325+00:00",
   "latest_data_period": "2026-12-04",
-  "last_verification": "2026-12-17T19:49:15.756693+00:00",
+  "last_verification": "2026-12-24T20:43:46.919704+00:00",
   "sources": [
     {
       "label": "IGAE e IMAI construcción",
@@ -15,7 +15,7 @@ window.DashboardUpdates={
       "label": "IFB construcción residencial",
       "provider": "INEGI",
       "published_latest_period": "2026-09",
-      "last_verification": "2026-12-17T19:49:15.756693+00:00",
+      "last_verification": "2026-12-24T20:43:46.919704+00:00",
       "status": "actualizado / verificado",
       "status_file": "ifb_residencial_update_status.json"
     },
@@ -71,7 +71,7 @@ window.DashboardUpdates={
       "label": "Avance del Programa de Vivienda para el Bienestar",
       "provider": "Sedatu / Presidencia",
       "published_latest_period": "2026-12-04",
-      "last_verification": "2026-12-12T07:08:09.884199+00:00",
+      "last_verification": "2026-12-18T19:03:44.652573+00:00",
       "status": "actualizado / verificado",
       "status_file": "pvb_update_status.json"
     },
@@ -79,15 +79,15 @@ window.DashboardUpdates={
       "label": "Condiciones habitacionales",
       "provider": "INEGI / SNIIV",
       "published_latest_period": "2024",
-      "last_verification": "2026-11-20T21:23:30.389388+00:00",
+      "last_verification": "2026-12-20T17:52:30.478975+00:00",
       "status": "consultado sin novedades",
       "status_file": "conditions_update_status.json"
     },
     {
       "label": "Índices laborales ENEC",
       "provider": "INEGI",
-      "published_latest_period": "2026-09",
-      "last_verification": "2026-12-16T22:44:51.188736+00:00",
+      "published_latest_period": "2026-10",
+      "last_verification": "2026-12-23T20:52:41.152081+00:00",
       "status": "actualizado / verificado",
       "status_file": "enec_indices_update_status.json"
     },
@@ -127,8 +127,8 @@ window.DashboardUpdates={
       "label": "PIB de vivienda",
       "provider": "INEGI · Cuenta Satélite de Vivienda",
       "published_latest_period": null,
-      "last_verification": "2026-11-20T21:26:54.363838+00:00",
-      "status": "actualizado / verificado",
+      "last_verification": "2026-12-20T17:54:01.620641+00:00",
+      "status": "consultado sin novedades",
       "status_file": "csvm_update_status.json"
     }
   ],
